@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaboi Cafe - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Outfit:wght@300;400;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="serving-overlay" class="serving-overlay">
+        <div class="serving-items">
+            <div class="serving-item item-1">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"></path><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path><line x1="6" y1="2" x2="6" y2="4"></line><line x1="10" y1="2" x2="10" y2="4"></line><line x1="14" y1="2" x2="14" y2="4"></line></svg>
+            </div>
+            <div class="serving-item item-2">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2v20"></path><path d="M2 12h20"></path></svg>
+            </div>
+            <div class="serving-item item-3">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l1 6H5l1-6Z"></path><path d="M8 9v12"></path><path d="M16 9v12"></path><path d="M12 9v12"></path></svg>
+            </div>
+        </div>
+        <div class="serving-text">SERVING...</div>
+    </div>
+
+    <div class="parallax-bg" id="parallax-bg">
+        <div class="bg-text">YABOI</div>
+    </div>
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <img src="logo.png" alt="Yaboi Logo" class="logo"
+                    onerror="this.style.display='none'; document.querySelector('.logo-text').style.display='block';">
+                <h1 class="logo-text" style="display:none;">YABOI</h1>
+            </div>
+        </header>
+
+        <nav>
+            <ul class="categories">
+                <li><a href="#hot-beverages">Hot Beverages</a></li>
+                <li><a href="#cold-beverages">Cold Beverages</a></li>
+                <li><a href="#food">Food</a></li>
+                <li><a href="#yaboi-series">YaBoi Series</a></li>
+                <li><a href="#mojitos">Mojitos</a></li>
+                <li><a href="#pastries">Pastries</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section id="hot-beverages" class="menu-section">
+                <h2>Hot Beverages</h2>
+                <div class="menu-grid">
+                    <div class="menu-item"><span class="item-name">Cappuccino</span><span class="item-price">185</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Espresso</span><span class="item-price">170</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Affogato</span><span class="item-price">190</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Macchiato</span><span class="item-price">210</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Latte</span><span class="item-price">195</span></div>
+                    <div class="menu-item"><span class="item-name">Mocha</span><span class="item-price">210</span></div>
+                </div>
+            </section>
+
+            <section id="cold-beverages" class="menu-section">
+                <h2>Cold Beverages</h2>
+                <div class="menu-grid">
+                    <div class="menu-item"><span class="item-name">Cold coffee</span><span class="item-price">180</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Iced latte</span><span class="item-price">185</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Americano</span><span class="item-price">170</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Caramel macchiato</span><span
+                            class="item-price">210</span></div>
+                    <div class="menu-item"><span class="item-name">White chocolate coffee</span><span
+                            class="item-price">280</span></div>
+                    <div class="menu-item"><span class="item-name">Cigarette coffee</span><span
+                            class="item-price">195</span></div>
+                </div>
+            </section>
+
+            <section id="food" class="menu-section">
+                <h2>Pasta & Sandwiches</h2>
+                <div class="menu-grid">
+                    <div class="item-category">Pasta</div>
+                    <div class="menu-item"><span class="item-name">Red</span><span class="item-price">210</span></div>
+                    <div class="menu-item"><span class="item-name">White</span><span class="item-price">200</span></div>
+
+                    <div class="item-category">Sandwich</div>
+                    <div class="menu-item"><span class="item-name">BMT</span><span class="item-price">180</span></div>
+                    <div class="menu-item"><span class="item-name">Egg</span><span class="item-price">100</span></div>
+                    <div class="menu-item"><span class="item-name">Sausage fatayer</span><span
+                            class="item-price">180</span></div>
+                    <div class="menu-item"><span class="item-name">Signature Choco Bun</span><span
+                            class="item-price">120</span></div>
+
+                    <div class="item-category">Breakfast</div>
+                    <div class="menu-item"><span class="item-name">English breakfast</span><span
+                            class="item-price">330</span></div>
+                </div>
+            </section>
+
+            <section id="yaboi-series" class="menu-section">
+                <h2>YaBoi Series</h2>
+                <div class="menu-grid">
+                    <div class="menu-item"><span class="item-name">Hazel Haunt</span><span class="item-price">140</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">The Golden Hour</span><span
+                            class="item-price">120</span></div>
+                    <div class="menu-item"><span class="item-name">The Eclipse</span><span class="item-price">120</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">The Cloud</span><span class="item-price">120</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">The Break</span><span class="item-price">120</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Brink & Cream</span><span
+                            class="item-price">140</span></div>
+                    <div class="menu-item"><span class="item-name">Midnight Velvet</span><span
+                            class="item-price">100</span></div>
+                </div>
+            </section>
+
+            <section id="mojitos" class="menu-section">
+                <h2>Mojitos</h2>
+                <div class="menu-grid">
+                    <div class="menu-item"><span class="item-name">Classic</span><span class="item-price">140</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Flavour</span><span class="item-price">150 -
+                            180</span></div>
+                </div>
+            </section>
+
+            <section id="pastries" class="menu-section">
+                <h2>Pastries</h2>
+                <div class="menu-grid">
+                    <div class="menu-item"><span class="item-name">Croissant</span><span class="item-price">—</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Cake slice</span><span class="item-price">—</span>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Muffins</span><span class="item-price">—</span></div>
+                    <div class="menu-item"><span class="item-name">Brownies</span><span class="item-price">—</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="social-links">
+                <a href="https://www.instagram.com/yaboi_blr?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                    target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram">
+                    <svg class="instagram-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+            </div>
+            <p>&copy; 2025 Yaboi. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
